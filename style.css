@@ -1,24 +1,28 @@
-:root{--ink:#2b2118;--paper:#fbf6ee;--accent:#a4372a;--muted:#6b5d50;--card:#fff;--line:#e6dccd}
+/* Fonts and palette follow veraison.co.za: Cormorant Garamond headings, Raleway text, Cinzel accents;
+   black, charcoal, gold, cream and wine. */
+:root{--black:#0D0D0D;--charcoal:#1A1A1A;--card:#2A2A2A;--gold:#C9A84C;--gold-deep:#A8873A;--cream:#F5EDD6;--wine:#6B1A2A;--muted:rgba(245,237,214,.7);--line:rgba(201,168,76,.25)}
 *{box-sizing:border-box}
-body{margin:0;font-family:Georgia,"Times New Roman",serif;color:var(--ink);background:var(--paper);line-height:1.6}
-a{color:var(--accent)}
-header{border-bottom:1px solid var(--line);background:#fff}
+body{margin:0;font-family:'Raleway',sans-serif;font-weight:400;color:var(--cream);background:var(--charcoal);line-height:1.7;font-size:17px}
+a{color:var(--gold)}
+a:hover{color:var(--cream)}
+header{background:var(--black);border-bottom:1px solid var(--line)}
 .wrap{max-width:60rem;margin:0 auto;padding:0 1.25rem}
-.bar{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:.5rem 1.5rem;padding:1rem 0}
-.brand{font-size:1.5rem;font-weight:bold;text-decoration:none;color:var(--ink)}
-.brand span{color:var(--accent)}
-nav a{margin-right:1rem;text-decoration:none;font-family:system-ui,sans-serif;font-size:.95rem}
-nav a[aria-current]{font-weight:bold;text-decoration:underline}
-main{padding:2rem 0 3rem}
-h1{font-size:2.1rem;line-height:1.2;margin:.2rem 0 .6rem}
-h2{margin-top:2.2rem;font-size:1.4rem}
-.lead{font-size:1.15rem;color:var(--muted);max-width:42rem}
-.doors{display:grid;grid-template-columns:repeat(auto-fit,minmax(13rem,1fr));gap:1rem;margin-top:1.5rem}
-.door{background:var(--card);border:1px solid var(--line);border-top:5px solid var(--accent);border-radius:6px;padding:1.1rem 1.2rem}
-.door h2{margin:0 0 .4rem;font-size:1.2rem}
-.door ul{margin:0;padding-left:1.1rem;font-family:system-ui,sans-serif;font-size:.95rem}
-.door li{margin:.3rem 0}
+.bar{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:.5rem 1.5rem;padding:1.1rem 0}
+.brand{font-family:'Cinzel',serif;font-size:1.5rem;letter-spacing:.08em;text-decoration:none;color:var(--cream)}
+.brand span{color:var(--gold)}
+nav a{margin-right:1.1rem;text-decoration:none;font-size:.8rem;font-weight:500;letter-spacing:.12em;text-transform:uppercase}
+nav a[aria-current]{color:var(--cream);border-bottom:1px solid var(--gold)}
+main{padding:2.5rem 0 3.5rem}
+h1,h2{font-family:'Cormorant Garamond',serif;font-weight:500;color:var(--cream);line-height:1.2}
+h1{font-family:'Cinzel',serif;font-weight:400;font-size:2.2rem;letter-spacing:.03em;margin:.2rem 0 .8rem}
+h2{margin-top:2.4rem;font-size:1.7rem}
+.lead{font-family:'Cormorant Garamond',serif;font-size:1.4rem;font-style:italic;color:var(--muted);max-width:42rem}
+.doors{display:grid;grid-template-columns:repeat(auto-fit,minmax(13rem,1fr));gap:1rem;margin-top:1.8rem}
+.door{background:var(--card);border:1px solid var(--line);border-top:3px solid var(--gold);padding:1.2rem 1.3rem}
+.door h2{margin:0 0 .5rem;font-size:1.5rem;color:var(--gold)}
+.door ul{margin:0;padding-left:1.1rem;font-size:.95rem}
+.door li{margin:.35rem 0}
 .orgs{list-style:none;padding:0}
-.orgs li{background:var(--card);border:1px solid var(--line);border-radius:6px;padding:.9rem 1.1rem;margin:.7rem 0}
-.orgs strong{display:block}
-footer{border-top:1px solid var(--line);color:var(--muted);font-family:system-ui,sans-serif;font-size:.85rem;padding:1.2rem 0 2rem}
+.orgs li{background:var(--card);border:1px solid var(--line);border-left:3px solid var(--wine);padding:1rem 1.2rem;margin:.8rem 0}
+.orgs strong{display:block;font-family:'Cormorant Garamond',serif;font-size:1.3rem;font-weight:600}
+footer{background:var(--black);border-top:1px solid var(--line);color:rgba(201,168,76,.65);font-family:'Cinzel',serif;font-size:.8rem;letter-spacing:.04em;padding:1.4rem 0 2rem}
